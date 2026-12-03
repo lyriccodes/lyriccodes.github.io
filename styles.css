@@ -1,6 +1,42 @@
 body {
-  background: #f6f1ff;
-  color: #272135;
-  font-family: system-ui, sans-serif;
-  margin: 3rem 1.5rem;
+  background: #eee4ff;
+  color: #241634;
+  font-family: Verdana, sans-serif;
+  margin: 0;
+  padding: 3rem 1.25rem;
+}
+
+main {
+  max-width: 38rem;
+  margin: 0 auto;
+  background: #faf6ff;
+  border: 2px solid #342151;
+}
+
+h1 {
+  margin: 0;
+  padding: 0.65rem 1rem;
+  border-bottom: 2px solid #342151;
+  background: linear-gradient(
+    to bottom,
+    #617ed4 0%,
+    #3d5fab 48%,
+    #2e4b94 49%,
+    #233b78 100%
+  );
+  color: #fff;
+  font-size: 1.15rem;
+  font-family: "Pixelify Sans", sans-serif;
+}
+
+h1::before {
+  content: "✦";
+  margin-right: 0.5rem;
+  color: #f4d3ff;
+}
+
+main a {
+  display: inline-block;
+  margin: 1.25rem 1rem;
+  color: #523198;
 }
