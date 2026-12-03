@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@700&display=swap");
 
 body {
   background: #eee4ff;
@@ -27,8 +27,8 @@ h1 {
     #233b78 100%
   );
   color: #fff;
-  font-size: 1.5rem;
-  font-family: "IBM Plex Mono", monospace;
+  font-size: 1.75rem;
+  font-family: "Pixelify Sans", sans serif;
 }
 
 h1::before {
