@@ -28,7 +28,7 @@ h1 {
   );
   color: #fff;
   font-size: 1.75rem;
-  font-family: "Pixelify Sans", sans serif;
+  font-family: "Pixelify Sans", sans-serif;
 }
 
 h1::before {
@@ -51,7 +51,7 @@ main a {
 .projects h2 {
   margin: 0 0 0.75rem;
   font-size: 1.375rem;
-  font-family: "Pixelify Sans", sans serif;
+  font-family: "Pixelify Sans", sans-serif;
   font-weight: 700;
 }
 
