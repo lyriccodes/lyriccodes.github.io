@@ -42,3 +42,27 @@ main a {
   margin: 1.25rem 1rem;
   color: #523198;
 }
+
+.projects {
+  padding: 1.25rem 1rem ;
+  border-top: 1px solid #bba7d3;
+}
+
+.projects h2 {
+  margin: 0 0 0.75rem
+  font-size: 1rem;
+}
+
+.projects h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.projects p {
+  margin: 0 0 0.75rem;
+  line-height: 1.5;
+}
+
+.projects a {
+  margin: 0;
+}
