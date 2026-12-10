@@ -112,6 +112,7 @@ main button {
   color: #D8C1FF;
   font-family: "Pixelify Sans", sans-serif;
   text-shadow: 1px 1px 0 #100b1d;
+  font-size:medium;
 }
 
 .projects {
