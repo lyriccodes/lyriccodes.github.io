@@ -41,7 +41,6 @@ h1::before {
 
 h2 {
   margin: 0;
-  padding: 0.65rem 1rem;
   border-bottom: 2px solid #D8C1FF;
   font-size: 1.25rem;
   font-family: Verdana, sans-serif;
@@ -63,12 +62,13 @@ main p {
 main dialog {
   position: flex;
   justify-content: space-between;
-  margin: 0 auto;
+  margin: 10 auto;
   background: #E9DFFF;
   max-width: 48rem;
   border-color: #E9DFFF;
   border-radius: 10px;
-  margin-top: 3rem 1.25rem;
+  box-shadow: 0 4px 12px #100b1d;
+  box-sizing: border-box;
 }
 
 .container {
