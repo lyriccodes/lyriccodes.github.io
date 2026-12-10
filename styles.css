@@ -15,12 +15,14 @@ main {
   margin: 0 auto;
   background: #faf6ff;
   border: 2px solid #342151;
+  border-radius: 10px;
 }
 
 h1 {
   margin: 0;
   padding: 0.65rem 1rem;
   border-bottom: 2px solid #342151;
+  border-radius: 5px;
   background: linear-gradient(
     to bottom,
     #617ed4 0%,
@@ -52,6 +54,19 @@ main a {
   color: #523198;
 }
 
+a:link, a:visited {
+  display: inline-block;
+  color: #D8C1FF;
+  font-family: "Pixelify Sans", sans-serif;
+  text-shadow: 1px 1px 0 #100b1d;
+  text-align: center;
+  text-decoration: none;
+}
+
+a:hover, a:active {
+  background-color: #523198;
+}
+
 main p {
   display: inline-block;
   margin: 1.25rem 1rem;
@@ -60,9 +75,7 @@ main p {
 }
 
 main dialog {
-  position: flex;
   justify-content: space-between;
-  margin: 10 auto;
   background: #E9DFFF;
   max-width: 48rem;
   border-color: #E9DFFF;
