@@ -6,6 +6,8 @@ body {
   font-family: Verdana, sans-serif;
   margin: 0;
   padding: 3rem 1.25rem;
+  display: grid;
+  place-items: center;
 }
 
 main {
@@ -40,9 +42,8 @@ h1::before {
 h2 {
   margin: 0;
   padding: 0.65rem 1rem;
-  border-bottom: 2px solid #342151;
-  background: #A787E4;
-  font-size: 1.75rem;
+  border-bottom: 2px solid #D8C1FF;
+  font-size: 1.25rem;
   font-family: Verdana, sans-serif;
 }
 
@@ -50,6 +51,54 @@ main a {
   display: inline-block;
   margin: 1.25rem 1rem;
   color: #523198;
+}
+
+main p {
+  display: inline-block;
+  margin: 1.25rem 1rem;
+  color: #100b1d;
+  line-height: 1.5;
+}
+
+main dialog {
+  position: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+  background: #E9DFFF;
+  max-width: 48rem;
+  border-color: #E9DFFF;
+  border-radius: 10px;
+  margin-top: 3rem 1.25rem;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  background: #D8C1FF;
+  border-color: #D8C1FF;
+  border-radius: 10px;
+  margin: auto 0;
+  align-items: center;
+}
+
+#exitBtn {
+  justify-content: center;
+  margin: 0 auto;
+}
+
+#closeBtn {
+  margin-right: 5px;
+}
+
+#openBtn {
+  display: inline-flex;
+}
+
+main button {
+  display: flex;
+  color: #D8C1FF;
+  font-family: "Pixelify Sans", sans-serif;
+  text-shadow: 1px 1px 0 #100b1d;
 }
 
 .projects {
