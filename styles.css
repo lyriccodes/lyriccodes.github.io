@@ -37,6 +37,15 @@ h1::before {
   color: #f4d3ff;
 }
 
+h2 {
+  margin: 0;
+  padding: 0.65rem 1rem;
+  border-bottom: 2px solid #342151;
+  background: #A787E4;
+  font-size: 1.75rem;
+  font-family: Verdana, sans-serif;
+}
+
 main a {
   display: inline-block;
   margin: 1.25rem 1rem;
