@@ -45,8 +45,25 @@
     });
     </script>
 
-    <section class="projects" aria-labelledby="projects-heading">
-      <h2 id="projects-heading">Projects</h2>
+    <nav id="myNav" class="nav" aria-labelledby="Project Navigation">
+      <button id="academicBtn" class="folders">Academic Projects</button> <button id="personalBtn" class ="folders">Personal Projects</button>
+    </nav>
+
+    <section class="projects" id="academic" aria-labelledby="academic-projects-heading">
+      <h2 id="academic-projects-heading">Academic Projects</h2>
+      
+      <article>
+        <span class = "category">JAVA FRAMEWORKS</span>
+        <h3>Coffee Shop Inventory Management System</h3>
+        <p>A Spring Boot inventory management application extended and customized for a coffee shop, featuring purchase functionality, custom inventory validation, and unit testing.</p>
+        <span class ="tag">Java 17</span> <span class="tag">Spring Boot</span> <span class="tag">Thymeleaf</span> <span class="tag">H2</span> <span class="tag">Maven</span> <span class="tag">JUnit</span>
+        <a href="https://github.com/lyriccodes/d287-java-frameworks">Private source code</a>
+      </article>
+      
+    </section>
+
+    <section class="projects" id="personal" aria-labelledby="personal-projects-heading" hidden>
+      <h2 id="personal-projects-heading">Personal Projects</h2>
       
       <article>
         <h3>Tarot Card Pull</h3>
@@ -68,6 +85,22 @@
         <a href="https://github.com/lyriccodes/menu-photo-audit">View code and sample results</a>
       </article>
     </section>
+
+    <script>
+
+      const academicFolder = document.getElementById("academic");
+      const personalFolder = document.getElementById("personal");
+
+      document.getElementById("academicBtn").addEventListener("click", () => {
+      academicFolder.hidden = false;
+      personalFolder.hidden = true;
+    });
+
+      document.getElementById("personalBtn").addEventListener("click", () => {
+      personalFolder.hidden = false;
+      academicFolder.hidden = true;
+    });
+    </script>
     
   </main>    
 </body>
