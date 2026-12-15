@@ -64,7 +64,7 @@ a:link, a:visited {
 }
 
 a:hover, a:active {
-  background-color: #523198;
+  background-color: #D8C1FF;
 }
 
 main p {
@@ -120,6 +120,15 @@ main button {
   grid-template-columns: repeat(2, 1fr);
   gap: 1em;
   text-align: center;
+}
+
+
+.folders{
+  background: #faf6ff;
+  border: 1px solid #bba7d3;
+  color: #241634;
+  padding: 1rem;
+  font-family: Verdana, sans-serif;
 }
 
 .projects {
