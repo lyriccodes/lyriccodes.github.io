@@ -56,7 +56,7 @@ main a {
 
 a:link, a:visited {
   display: inline-block;
-  color: #D8C1FF;
+  
   font-family: "Pixelify Sans", sans-serif;
   text-shadow: 1px 1px 0 #100b1d;
   text-align: center;
@@ -113,6 +113,12 @@ main button {
   font-family: "Pixelify Sans", sans-serif;
   text-shadow: 1px 1px 0 #100b1d;
   font-size:medium;
+}
+
+.nav{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1em;
 }
 
 .projects {
