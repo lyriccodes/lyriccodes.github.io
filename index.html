@@ -100,18 +100,28 @@
 
     <script>
 
-      const academicFolder = document.getElementById("academic");
-      const personalFolder = document.getElementById("personal");
+      const academicButton = document.getElementById("academicBtn");
+      const personalButton = document.getElementById("personalBtn");
+      const academicSection = document.getElementById("academic");
+      const personalSection = document.getElementById("personal");
 
-      document.getElementById("academicBtn").addEventListener("click", () => {
-      academicFolder.hidden = false;
-      personalFolder.hidden = true;
+
+      academicButton.addEventListener("click", () => {
+        academicButton.classList.add('selected');
+        personalButton.classList.remove('selected');
+
+        academicSection.hidden = false;
+        personalSection.hidden = true;
     });
 
-      document.getElementById("personalBtn").addEventListener("click", () => {
-      personalFolder.hidden = false;
-      academicFolder.hidden = true;
+      personalButton.addEventListener("click", () => {
+        personalButton.classList.add('selected');
+        academicButton.classList.remove('selected');
+
+        personalSection.hidden = false;
+        academicSection.hidden = true;
     });
+      
     </script>
     
   </main>    
