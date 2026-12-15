@@ -134,6 +134,13 @@ main button {
   cursor: pointer;
 }
 
+.folders:hover, folders:active {
+  background-color: #eee4ff;
+  border: #a787e4;
+  cursor: pointer;
+  transition: 150ms;
+}
+
 .tag{
   display: inline-block;
   background: #e3d4ff;
@@ -161,6 +168,15 @@ main button {
   border-top: 1px solid #bba7d3;
   padding-top: 1rem;
   margin-top: 1rem;
+}
+
+.disclaimer{
+  display: block;
+  font-size: 0.85rem;
+  font-style: italic;
+  color: #6b508f;
+  margin-top: 1rem;
+  line-height: 1.5rem;
 }
 
 .projects {
