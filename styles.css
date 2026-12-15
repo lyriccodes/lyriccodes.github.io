@@ -120,15 +120,36 @@ main button {
   grid-template-columns: repeat(2, 1fr);
   gap: 1em;
   text-align: center;
+  padding: 0.25rem 1rem;
 }
 
-
 .folders{
+  display: flex;
+  justify-content: center;
   background: #faf6ff;
   border: 1px solid #bba7d3;
   color: #241634;
   padding: 1rem;
   font-family: Verdana, sans-serif;
+}
+
+.tag{
+  display: inline-block;
+  background: #e3d4ff;
+  border: 1px solid #bba7d3;
+  color: #523198;
+  font-size: 0.8rem;
+  padding: 0.25rem 0.5rem;
+  margin: 0.15rem;
+}
+
+.category{
+  display: inline-block;
+  color: #6b508f;
+  font-size: 0.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
 }
 
 .projects {
