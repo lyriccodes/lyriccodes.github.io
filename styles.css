@@ -153,6 +153,16 @@ main button {
   margin-bottom: 10px;
 }
 
+.private-source{
+  display: block;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #6b508f;
+  border-top: 1px solid #bba7d3;
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
 .projects {
   padding: 1.25rem 1rem ;
   border-top: 1px solid #bba7d3;
