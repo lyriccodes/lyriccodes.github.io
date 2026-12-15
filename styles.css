@@ -131,6 +131,7 @@ main button {
   color: #241634;
   padding: 1rem;
   font-family: Verdana, sans-serif;
+  cursor: pointer;
 }
 
 .tag{
