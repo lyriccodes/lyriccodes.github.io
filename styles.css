@@ -140,6 +140,11 @@ main button {
   border-color: #a787e4;
 }
 
+.folders .selected {
+  background: #e3d4ff;
+  border-color: #8b6db5;
+}
+
 .tag{
   display: inline-block;
   background: #e3d4ff;
